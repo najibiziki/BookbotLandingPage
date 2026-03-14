@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BookBot</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="ico.png" />
+    <link rel="shortcut icon" href="ico.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <div class="logo">BookBot<span>.</span></div>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+
+        <!-- Link updated with class and data-path -->
+        <a href="#" class="btn-nav nav-link" data-path="/register"
+          >Start Free Trial</a
+        >
+      </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="hero-section">
+      <div class="hero-content">
+        <span class="tagline">WhatsApp Automation for Business</span>
+        <h1>Automate Your Appointments.<br />Focus on Your Craft.</h1>
+        <p class="hero-subtitle">
+          Stop missing calls and managing manual bookings. BookBot handles
+          client scheduling, reminders, and calendar management via WhatsApp
+          automatically.
+        </p>
+        <div class="hero-cta">
+          <!-- Link updated with class and data-path -->
+          <a href="#" class="btn-primary nav-link" data-path="/register">
+            Start Free Trial <span>&rarr;</span>
+          </a>
+          <a href="#pricing" class="btn-secondary-outline"> See Plans </a>
+        </div>
+      </div>
+
+      <!-- PHONE MOCKUP -->
+      <div class="hero-visual">
+        <div class="phone-mockup-pro">
+          <div class="phone-notch"></div>
+          <div class="phone-screen">
+            <div class="status-bar">
+              <span>09:41</span>
+              <div class="status-icons">📶 🍃 🔋</div>
+            </div>
+
+            <div class="app-header">
+              <div class="header-back">&larr;</div>
+              <div class="header-avatar"></div>
+              <div class="header-info">
+                <h3>Mike's Barbershop</h3>
+                <span class="status-text">online</span>
+              </div>
+            </div>
+
+            <div class="chat-area">
+              <div class="message-row user">
+                <div class="message-bubble user-bubble">
+                  Hi, do you have a slot for a haircut tomorrow?
+                </div>
+              </div>
+
+              <div class="message-row bot">
+                <div class="message-bubble bot-bubble">
+                  Hello! 👋 Yes, I have availability tomorrow. Which time works
+                  best?
+                </div>
+              </div>
+
+              <div class="message-row bot">
+                <div class="interactive-buttons">
+                  <span class="reply-btn">10:00 AM</span>
+                  <span class="reply-btn">02:30 PM</span>
+                  <span class="reply-btn">05:00 PM</span>
+                </div>
+              </div>
+
+              <div class="message-row user">
+                <div class="message-bubble user-bubble">02:30 PM please.</div>
+              </div>
+
+              <div class="message-row bot">
+                <div class="message-bubble bot-bubble confirmed">
+                  <span class="check-icon">✅</span>
+                  <div class="confirm-text">
+                    <strong>Booking Confirmed!</strong>
+                    <span>Tomorrow at 02:30 PM</span>
+                    <small>You will receive a reminder 1 hour before.</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- FEATURES SECTION -->
+    <section id="features" class="features-section">
+      <div class="container">
+        <h2>Built for Busy Business Owners</h2>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">⚡</div>
+            <h3>Instant Replies</h3>
+            <p>
+              Your bot answers immediately, 24/7. Capture leads even when you
+              are with a client.
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">📅</div>
+            <h3>Zero Double-Bookings</h3>
+            <p>
+              The system checks your real-time availability before confirming
+              any appointment.
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">📈</div>
+            <h3>Grow Revenue</h3>
+            <p>
+              Reduce no-shows and fill your calendar without hiring a
+              receptionist.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section id="pricing" class="pricing-section">
+      <div class="container">
+        <h2>Simple, Predictable Pricing</h2>
+        <p class="section-subtitle">
+          Start automating today. Upgrade when you need reminders.
+        </p>
+
+        <div class="pricing-grid">
+          <!-- STARTER PLAN -->
+          <div class="pricing-card">
+            <h3>Starter</h3>
+            <div class="price-tag">
+              <span class="currency">$</span>
+              <span class="amount">30</span>
+              <span class="period">/mo</span>
+            </div>
+            <p class="plan-desc">Automate your bookings instantly</p>
+            <ul class="feature-list">
+              <li><span class="check">✓</span> WhatsApp Auto-Reply Bot</li>
+              <li><span class="check">✓</span> Appointment Scheduling</li>
+              <li><span class="check">✓</span> Working Hours Setup</li>
+              <li><span class="check">✓</span> Basic Dashboard</li>
+              <li class="muted">
+                <span class="cross">✕</span> Automated Reminders
+              </li>
+            </ul>
+            <!-- Link updated -->
+            <a href="#" class="btn-plan-outline nav-link" data-path="/register">
+              Get Started
+            </a>
+          </div>
+
+          <!-- PRO PLAN -->
+          <div class="pricing-card pro">
+            <div class="popular-badge">BEST VALUE</div>
+            <h3>Pro</h3>
+            <div class="price-tag">
+              <span class="currency">$</span>
+              <span class="amount">50</span>
+              <span class="period">/mo</span>
+            </div>
+            <p class="plan-desc">Reduce no-shows and protect your time</p>
+            <ul class="feature-list">
+              <li><span class="check">✓</span> Everything in Starter</li>
+              <li>
+                <span class="check highlight">✓</span>
+                <strong>100 Reminder Messages</strong>
+              </li>
+              <li><span class="check">✓</span> Reduce No-Shows by 80%</li>
+              <li><span class="check">✓</span> Priority Support</li>
+              <li><span class="check">✓</span> Advanced Analytics</li>
+            </ul>
+            <!-- Link updated -->
+            <a href="#" class="btn-plan-solid nav-link" data-path="/register">
+              Start Free Trial
+            </a>
+          </div>
+        </div>
+
+        <p class="pricing-footer-note">
+          Need more reminders? Contact us for custom add-on packs.
+        </p>
+      </div>
+    </section>
+
+    <!-- FOOTER CTA -->
+    <section class="footer-cta">
+      <h2>Ready to save 10 hours a week?</h2>
+      <p>Join thousands of businesses automating their bookings.</p>
+      <!-- Link updated -->
+      <a href="#" class="btn-primary-light nav-link" data-path="/register">
+        Create Your Account
+      </a>
+    </section>
+
+    <script>
+      const PRODUCTION_URL = "https://your-react-app.vercel.app";
+      const LOCAL_URL = "http://localhost:3000";
+
+      const IS_LOCAL =
+        window.location.hostname === "localhost" ||
+        window.location.hostname === "127.0.0.1";
+      const BASE_URL = IS_LOCAL ? LOCAL_URL : PRODUCTION_URL;
+
+      const links = document.querySelectorAll(".nav-link");
+
+      links.forEach((link) => {
+        const path = link.getAttribute("data-path");
+        if (path) {
+          link.href = BASE_URL + path;
+        }
+      });
+    </script>
+  </body>
+</html>
